@@ -1,0 +1,12 @@
+ <form  [formGroup]="messageForm" (ngSubmit)="onSubmit()"
+    class="d-flex flex-column gap-2 p-3 h-vh rounded-4 bg-info">
+        
+        <label for="message">Message</label>
+        <input id="message" class="rounded-2" type="text" formControlName="message"/>
+        
+        <label for="room">Send to a Room </label>
+        <input id="room" type="text" class="rounded-2" formControlName="roomID"/>
+        <button type="submit" class="rounded-2" >
+            Send
+        </button>
+    </form>

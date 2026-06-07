@@ -1,0 +1,6 @@
+<form  [formGroup]="joinGroupForm" (ngSubmit)="joinGroup()" class="d-flex flex-column gap-2 p-3 rounded-3 h-100">
+
+    <label id="label-join-room" for="input-join-room" >Join a room </label>
+    <input id="input-join-room" class="rounded-2" type="text" formControlName="roomName"/>
+    <button type="submit" class="mt-auto rounded-2" >Join Room</button>    
+</form>

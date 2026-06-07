@@ -1,0 +1,21 @@
+<div class="bg-c1 p-4 rounded-4 fs-10">
+
+    <div id="div-forms" class="d-flex flex-row gap-2 h-25 rounded-4 bg-c3">
+        <app-send-message-form />
+        <app-join-group-form />
+    </div>
+
+    <p class="p-2 text-white">ID for this session : {{this.socketService.socketID()}}</p>
+    <div id="div-info" class="bg-c3 p-4  rounded-4 ">
+
+        <p class="text-center ">Your Messages</p>
+        @if (!this.socketService.mssgList()) {
+        <p class="text-center ">Your Messages will be displayed here</p>
+        }
+        @for (message of this.socketService.mssgList(); track $index) {
+        @if ($index != 0) {
+        <p class="bg-c4 p-2 rounded-4 border border-black border-1"><span>{{$index}}.</span> {{message}}</p>
+        }
+        }
+    </div>
+</div>

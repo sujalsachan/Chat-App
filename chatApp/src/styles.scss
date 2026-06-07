@@ -1,0 +1,18 @@
+// 1. ALL @use statements MUST come first at the very top
+@use "../node_modules/bootstrap/scss/bootstrap" with (
+  $theme-colors: (
+    "c1":        #111844, // Midnight Blue
+    "c2":      #4B5694, // Dim Gray Dark
+    "c3": #7288AE, // Dim Gray Light
+    "c4":          #EAE0CF  // Wheat
+  )
+);
+
+// 2. Your individual color variables (if you want to use them elsewhere in this file)
+$color-wheat:          #EEE6AB;
+$color-tan:            #C5BC8E;
+$color-dim-gray-light: #696758;
+$color-dim-gray-dark:  #45484B;
+$color-midnight-blue:  #36393B;
+
+// 3. Write any other custom global styles below this line
